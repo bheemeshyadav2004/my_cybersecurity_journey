@@ -1,126 +1,130 @@
-# 🛡️ Day 01 – Networking Fundamentals
-
-**Learning Phase:** 01 – Fundamentals  
-**Domain:** Computer Networking  
-**Status:** Learning and Practising
+# Day 01 – Networking Fundamentals 🌐
 
 ## 🎯 Learning Objectives
 
-Understand how computers communicate with each other, how devices connect to networks and how network communication works.
+Understand how computers communicate with each other over a network and how devices access the internet.
 
----
+## 1. Introduction to Networking
 
-## 📚 Topics Covered
+A computer network is a group of connected devices that communicate and share information.
 
-### 1. Introduction to Computer Networking
-- What is computer networking?
-- Why do computers communicate?
-- How devices exchange information.
+Examples:
+- Computers connected in a college lab.
+- Smartphones connected to the same Wi-Fi.
+- Servers communicating with websites.
 
-### 2. Types of Networks
-- LAN – Local Area Network
-- MAN – Metropolitan Area Network
-- WAN – Wide Area Network
+## 2. Types of Networks
 
-### 3. Client-Server Architecture
-- What is a client?
-- What is a server?
-- How clients communicate with servers.
+| Network | Full Form | Purpose |
+|---|---|---|
+| LAN | Local Area Network | Connects devices within a small area |
+| MAN | Metropolitan Area Network | Connects networks across a city |
+| WAN | Wide Area Network | Connects networks across large geographical areas |
 
-### 4. IP Addresses
-- What is an IP address?
-- IPv4
-- IPv6
-- Public IP address
-- Private IP address
-- How routers and private networks work.
+## 3. Client-Server Architecture
 
-### 5. MAC Addresses
-- What is a MAC address?
-- Physical address of a network interface.
-- Difference between IP and MAC addresses.
+- Client: A device or application that requests a service.
+- Server: A computer or application that provides the requested service.
 
-### 6. TCP and UDP
-- Introduction to TCP.
-- Introduction to UDP.
-- Differences between TCP and UDP.
+Example: When I open a website, my browser acts as the client and the website's server responds to my request.
 
-### 7. Network Ports
-- What are ports?
-- Why applications use different ports.
-- Common network ports.
+## 4. IP Addresses
 
-### 8. DNS (Domain Name System)
-- What is DNS?
-- How domain names resolve to IP addresses.
-- DNS resolution basics.
+An IP address identifies a device's network interface so that it can communicate over an IP network.
 
-### 9. DHCP (Dynamic Host Configuration Protocol)
-- What is DHCP?
-- Automatic IP address assignment.
-- DORA process:
-  1. Discover
-  2. Offer
-  3. Request
-  4. Acknowledge
+### IPv4
+- Uses 32 bits.
+- Example: `192.168.1.10`
 
-### 10. Default Gateway
-- What is a default gateway?
-- How devices communicate outside their local network.
-- Role of routers.
+### IPv6
+- Uses 128 bits.
+- Developed to provide a much larger address space.
 
----
+## 5. Public IP vs Private IP
 
-## 💻 Practical Commands
+### Private IP
+- Used inside local networks.
+- Usually assigned by a router.
+- Not directly reachable from the public internet.
 
-### Windows CMD
+Examples:
+- `192.168.1.10`
+- `10.0.0.5`
 
-| Command | Purpose |
+### Public IP
+- Used to identify a network's internet-facing connection.
+- Assigned by an internet service provider or upstream network.
+
+### Practical Example: PG Wi-Fi
+
+Imagine 10 people in a PG sharing one Jio Wi-Fi connection.
+
+- Each person's device can have its own private IP address.
+- The router connects the PG network to the internet.
+- Devices generally share the same public IP when accessing the internet through that connection, using NAT.
+
+## 6. MAC Address
+
+A MAC address is a link-layer address associated with a network interface.
+
+Example:
+
+`A4:5E:60:12:AB:CD`
+
+It helps identify network interfaces within a local network.
+
+## 7. Network Protocols
+
+A network protocol is a set of rules that allows devices to communicate.
+
+Examples:
+
+| Protocol | Purpose |
 |---|---|
-| `ipconfig` | Display IP configuration |
-| `ipconfig /all` | Display detailed network information |
-| `ping 8.8.8.8` | Test network connectivity |
-| `nslookup google.com` | Investigate DNS resolution |
-| `tracert google.com` | Trace the network route |
-| `netstat -ano` | Display network connections and PIDs |
+| HTTP | Transfers web content |
+| HTTPS | Secure communication with websites |
+| TCP | Reliable, connection-oriented communication |
+| UDP | Connectionless communication |
+| DNS | Converts domain names into IP addresses |
+| DHCP | Automatically provides network configuration |
+| FTP | Transfers files |
 
-### Kali Linux
+## 8. DHCP
 
-| Command | Purpose |
-|---|---|
-| `ip addr` | Display network interfaces and IP addresses |
-| `ip route` | Display routing information |
-| `ping -c 4 8.8.8.8` | Test network connectivity |
-| `nslookup` | Investigate DNS resolution |
-| `ss -tunap` | Display socket information |
-| `ip link` | Display network interfaces |
+DHCP stands for Dynamic Host Configuration Protocol.
 
----
+It automatically provides network configuration to devices, such as:
+- IP address
+- Subnet mask
+- Default gateway
+- DNS server information
 
-## 🧪 Practical Learning
+### DHCP Process – DORA
 
-- Explored IP configuration on Windows.
-- Studied public and private IP addresses.
-- Investigated MAC addresses.
-- Learned DHCP and network protocols.
-- Explored how devices communicate through a router.
+1. Discover – The client searches for a DHCP server.
+2. Offer – The server offers an IP address.
+3. Request – The client requests the offered address.
+4. Acknowledge – The server confirms the assignment.
 
-## 🧰 Tools and Environment
+## 9. Default Gateway
 
-- Windows 11
-- Kali Linux
-- Oracle VirtualBox
-- Windows Command Prompt
-- Kali Linux Terminal
+A default gateway is the device that forwards traffic from a local network to other networks when no more specific route is available.
 
-## 🎓 Key Takeaways
+Example: In a typical home or PG network, the Wi-Fi router acts as the default gateway.
 
-Developed an understanding of how devices communicate, how IP addresses are assigned, how routers connect networks and how common networking protocols support communication.
+## ✅ Day 01 Summary
 
-## 📌 Next Learning Stage
+Topics studied:
 
-**Day 02 – OSI Model and TCP/IP Model**
+- Introduction to computer networking
+- LAN, MAN and WAN
+- Client-server architecture
+- IPv4 and IPv6
+- Public and private IP addresses
+- MAC addresses
+- Network protocols
+- DHCP and its DORA process
+- Default gateway
+- NAT using the shared PG Wi-Fi example
 
----
-
-*This documentation is part of my cybersecurity learning journey towards becoming internship-ready by March 2027.*
+**Next Learning Stage:** Day 02 – Linux Fundamentals 🐧
